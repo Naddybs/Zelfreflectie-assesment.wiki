@@ -10,11 +10,13 @@ Na de midterm assesment heb ik waardevolle feedback gekregen die me bewust heeft
 
 ### Reflectie op studievoortgang
 _Wat ging goed?_
+
 Ik heb tijdens mijn studieproces vooruitgang geboekt en veel leermomenten ervaren. In korte tijd heb ik best veel nieuwe kennis opgedaan, wat mijn vermogen om lastigere onderwerpen te begrijpen heeft vergroot. Een opmerkelijke aspect van mijn studievoortgang is mijn verbeterde vaardigheid in het omgaan met uitdagingen, en vooral in samenwerkingssituaties. Door samen te werken aan projecten heb ik geleerd hoe ik effectief kan communiceren, conflicten kan oplossen en kan bijdragen aan teamdoelen.
 
 Het meest waardevolle aspect van mijn studievoortgang tot nu toe is de persoonlijke groei die ik heb doorgemaakt. Ik heb ontdekt hoe ik mijn sterke punten kan benutten en tegelijkertijd werk aan het verbeteren van mijn zwakke punten. Ik ben trots op de stappen die ik zet. Het vermogen om mezelf voortdurend te verbeteren vormt voor mij succes.
 
 _Wat ging niet goed?_
+
 Mijn studieproces verliep niet zo goed in de eerste helft van het semester. Ik had moeite om bij te blijven en miste structuur vanwege een gebrek aan kennis en externe omstandigheden. Ik realiseer me nu dat ik meer nadruk moet leggen op het vragen om hulp, vooral wanner ik achterloop. Dit is een gebied waar ik aan moet werken om mijn leerproces te verbeteren.
 
 ### Feedback.1
