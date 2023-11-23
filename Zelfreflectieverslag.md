@@ -73,3 +73,38 @@ Deze feedback geeft aan dat er meer initiatief moet worden genomen bij het stell
 3. **Verandering in mentaliteit**
 * Neem verantwoordelijkheid voor mijn eigen leerproces en bekijk docenten als hulpbronnen die mij kunnen begeleiden.
 
+### Feedback.4
+
+`Feedback: "Zorg dat je tools voor je werken (regelmatig opslaan, automatisch committen, dat soort dingen)."`
+
+**Begrip van de feedback**
+Deze feedback wijst op het belang van effectieve tools en gewoonten bij het coderen. Hiermee wordt benadrukt dat het gebruik van tools zoals ht regelmatig opslaan en automatisch committen bijdraagt aan een efficiënter codeerproces. Het doelt dus op productiever te kunnen werken door het inzetten van hulpmiddelen.
+
+1. **Oplaan routine**
+* Stel een regelmatige routine in voor het opslaan van mijn werk tijdens het coderen.
+* Zoek naar extentions op VScode die automatisch opslaan om verlies van werk dit keer te voorkomen.
+2. **regelmatig committen**
+* Niet vergeten mijn werk regelmatig te committen en dit consistent bij te houden.
+*3. **Leer over tools**
+* verdiepen in het gebruiken van Git en het werken in branches
+
+### Conclusie, toekomstplan
+1. **Structuur en documentatie**
+* Beter plannen eb structuur vinden in opdrachten
+* Toepassen DOD's moet prio worden bij het voltooien van deel- leertaken
+* Documentatie en werrk verbeteren door regelmatig op te slaan en te committen
+
+2. **Persoonlijke ontwikkeling**
+* Neem verantwoordelijkheid voor eigen leren door actief te werken aan het opbouwen van kennis buiten de lessen om
+* Hulp vragen belangrijk onderdeel van mijn proces, eerder om hulp vragen
+
+3. **Gezondheid en welzijn**
+* Opbouwen van een beter slaapritme belangrijk voor mijn welzijn en zal bijdragen aan mijn effectiviteit op school.
+* Zorgen voor een minder zware lading bij school gerelateerde zaken, en op het moment dat ik ben geweest bij de psycholoog mijzelf de ruimte geven om dit te verwerken zonder dat dit mijn schoolwerk in de weg staat.
+
+4. **Verbetering van bewijsbeschrijngen**
+* Ik zal aandacht besteden aan het verbeteren van mijn bewijsbeschrijvingen in portflow om mijn werk duidelijker en overtuigender te presenteren
+
+
+
+
