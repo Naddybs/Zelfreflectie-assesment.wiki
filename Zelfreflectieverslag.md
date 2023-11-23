@@ -57,3 +57,19 @@ Deze feedback wijst op het belang van consistentie en actieve deelname aan check
 
 ### Feedback.3
 
+
+`Feedback: "Meer  vragen ... als je vast loopt, als je een goede bron zoekt, als je team niet functioneert. De docenten zijn er om je te helpen, je hebt nu nog een heel klein beetje een HAVO mentaliteit."`
+
+**Begrip van de feedback:**
+Deze feedback geeft aan dat er meer initiatief moet worden genomen bij het stellen van vragen, vooral in situaties waarin ik vastloop, opzoek ben naar betrouwbare bronnen of wanneer er problemen zijn met de samenwerking. Daarnaast wordt aangegeven dat het belangrijk is om actief gebruik te maken van de beschikbare ondersteuning van docenten.
+
+**Hoe dit te verbeteren?**
+
+1. **Actieve vragenstelling bij problemen**
+* Identificeer snel wanneer ik vastloop in een opdracht en stel direct gerichte vragen om duidelijkheid te verkrijgen.
+* Niet twijfelen om hulp te vragen, vooral als ik moeite heb met bepaalde concepten.
+2. **Initiatief bij teamproblemen**
+* Wees proactief als ik merk dat het team niet goed functioneert. Identificeer de problemen en bespreek ze met de teamleden om oplossingen te vinden.
+3. **Verandering in mentaliteit**
+* Neem verantwoordelijkheid voor mijn eigen leerproces en bekijk docenten als hulpbronnen die mij kunnen begeleiden.
+
