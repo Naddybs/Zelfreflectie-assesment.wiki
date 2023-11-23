@@ -1,0 +1,59 @@
+# Midterm assesment 1 - Het statische web
+
+## Feedback van het midterm assesment:
+
+Na de midterm assesment heb ik waardevolle feedback gekregen die me bewust heeft gemaakt van enkele tekortkomingen in mijn aanpak. De algemene punten die zijn benadrukt omvatten;
+*  Het zorgvuldig volgen van de Definitions Of Done (DOD)
+*  Actieve betrokkenheid bij checkpoints
+*  Meer initiatief tonen bij het vragen om hulp
+*  Ervoor zorgen dat tools voor mij werken (regelmatig opslaan, automatisch committen etc.)
+
+### Reflectie op studievoortgang
+
+Mijn studieproces verliep niet zo goed in de eerste helft van het semester. Ik had moeite om bij te blijven en miste structuur vanwege een gebrek aan kennis en externe omstandigheden. Ik realiseer me nu dat ik meer nadruk moet leggen op het vragen om hulp, vooral wanner ik achterloop. Dit is een gebied waar ik aan moet werken om mijn leerproces te verbeteren.
+
+### Feedback.1
+
+`Feedback: "Let goed op de DOD's van de deeltaak of leertaak. De dingen die daar staan helpen je met een opdracht volledig af te ronden en helpen om goed te leren ontwerpen en coderen."`
+
+**Begrip van de feedback:**
+Deze feedback benadrukt het belang van het volgen van de Defenitions Of Done(DOD) voor elke deeltaak of leertaak. De DOD's fungeren als richtlijnen om ervoor te zorgen dat een opdracht volledig wordt afgerond en bieden een leidraad voor effectief ontwerpen en coderen. Hiermee verbeter je niet allen de kwaliteit van je werk, maar verbeter je ook je vaardigheden op het gebied van ontwerpen en coderen.
+
+**Hoe dit te verbeteren?**
+
+1. **Grondige DOD analyse**
+* Neem de tijd om de DOD's grondig te analyseren bij het begin van elke deel- or leertaak.
+* Noteer de specifieke vereisten die moeten worden vervuld om aan de DOD's te voldoen.
+2. **Verwerken in werkproces**
+* verwerk de DOD vereisten in mijn werkproces, zodat ik er continu rekening mee blijf houden tijdens het ontwerpen en coderen.
+* Doe dit met behulp van een checklist im ervoor te zorgen dat ik alle DOD items heb behandeld voordat ik een taak als voltooid heb beschouwd.
+3. **Vraag om verduidelijking**
+* Als bepaalde DOD vereisten niet volledig duidelijk zijn, vraag het aan docenten of klasgenoten.
+* Er voor zorgen dat het duidelijk is wat er van me wordt verwacht.
+4. **Reflectie portflow**
+* Neem in mijn bewijsbeschrijvingen op portflow op hoe ik de DOD's heb toegepast in mijn werk.
+5. **Feedback integreren in toekomstige taken**
+* Leer van eerder gegeven feedback over het niet goed opvolgen van de DOD's en verander dit in toekomstige zaken. Laat zien hoe je het dan anders hebt aangepakt.
+
+
+
+### Feedback.2
+
+`Feedback: " je maakt het jezelf moeilijk door er niet altijd te zijn en niett mee te doen met de checkpoints op vrijdag`
+
+**Begrip van de feedback:**
+Deze feedback wijst op het belang van consistentie en actieve deelname aan checkpoints op vrijdag. Het suggereert dat mijn afwezigheid invloed kan hebben op mijn eigen begrip van de taken. Tot slot benadrukt het ook het belang van regelmatige controle en evaluatie van mijn voortgang.
+
+**Hoe dit te verbeteren?**
+
+1. **Actieve deelname aan checkpoints:**
+* Maak een duidelijke planning waarin de checkpoints op vrijdag zijn opgenomen als vaste activiteit.
+2. **Voorbereiding voor checkpoints:**
+* Besteed tijd aan het voorbereiden van vragen of aandachtspunten voor de checkpoints. Ervoor zorgen dat ik mijn voortgang begrijp en eventuele obstakels kan identificeren voordat ik naar een checkpoint ga.
+3. **Communicatie met docenten**
+* Als ik een checkpoint dreig te missen vanwege externe omstandigheden, communiceer het dan vooraf met de docenten en probeer alternatieve oplossingen te vinden.
+4. **Aannemen van een proactieve houding**
+* Een proactieve houding aannemen bij het oplossen van problemen en het zoekennaar hulp. Laat docenten weten wanneer ik vastloop!!
+
+### Feedback.3
+
