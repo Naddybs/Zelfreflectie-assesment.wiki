@@ -115,6 +115,18 @@ _Verbetering:_ Hoewel ik issues heb gegeven aan teamgenoten, kan ik dit verbeter
 
 _Verbetering:_ Mijn wireflow was goed, maar ik kan de interactie verbeteren door nieuwe interacties te bedenken en de breakdown specifieker te noteren.
 
+## Algemene reflectie
 
+_Wat gaat er goed vergeleken met het begin?_
+
+Ik heb een lange tijd best veel moeite gehad met het structureren en een overzicht te creëeren van al het werk dat gedaan moest worden. Dit was overweldigend en belemmerde mijn capaciteiten om goed werk te leveren. 
+
+Alhoewel ik er nog niet helemaal ben, gaat het in dat opzicht wel beter. Ik heb geleerd om voor mezelf een overzicht te maken en mijn werk beter in te plannen en dit te noteren. Dit heeft me erg geholpen om een zware lading te verlichten bij het krijgen van nieuwe opdrachten. Ook heb ik beter leren omgaan en begrip gekregen met het feit dat ik soms meer tijd nodig heb en niet alles in 1x perfect moet zijn of gaat. 
+
+Op het gebied van lesstof heb ik beter leren coderen en nieuwe dingen  geleerd zoals de codeertaal JavaScript. Over het algemeen ben ik vooruitgegaan in het coderen. ALhoewel er nog veel ruimte is voor verbetering maak ik kleine stappen vooruit. Dit geeft me motivatie.
+
+Een groot valkuil voor mij was het vragen om hulp. Dit is iets wat ik heel moeilijk vind. Ik heb na mijn vorige reflectie gesprek geprobeerd om meer vooruit te komen en hulp te vragen aan docenten en anderen. Dit gaat nog niet helemaal perfect maar ook hierin ben ik gegroeid.
+
+Ik heb geleerd wat zelfstandiger te worden door bepaalde dingen gelijk proberen aan te pakken en de nodige vragen te stellen zodat ik niet vastloop. Ik vind het fijn dat we deze sprint alleen werken. Nu heb ik beter overzicht over wat mijn eigen capaciteiten zijn en kan ik meer verantwoordelijkheid nemen voor mijn eigen werk en resultaten.
 
 
