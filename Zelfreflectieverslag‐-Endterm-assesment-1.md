@@ -62,3 +62,48 @@ _Deze wiki bevat ee gedetaileerde blik op mijn progressie en leerproces op deze 
 **WCAG test**
 * `Gedragsindicatoren:`
 - 1.1.3, 1.3.1: Test om te kijken of een website toegankelijk is volgens de WCAG richtlijnen.
+
+## Vergelijking methode en technieken met mijn portflow
+In dit kopje vergelijk ik de toegepaste methoden en technieken met mijn persoonlijke workflow, waarbij ik me richt op de noodzakelijke bewijslast voor specifieke gedragsindicatoren. Dit geeft me inzicht in mijn ontwikkeling en toont gebieden waar verbetering voor mogelijk is.
+
+###  Noodzakelijk, MOET NOG CHECKPOINTEN VOOR ENDTERM!!!!
+
+* `1.1.1 Documentatie beoordeling:`
+Mijn documentatie uit de voorgaande sprints is nog niet beoordeeld. Mijn manier van documenteren is veel uitgebreider geworden en ik ben hierin best gegroeid. **LAAT DIT CHECKPOINTEN**
+
+* `1.1.2 Gebruik van principes en conventies`
+Ik heb hierop geen feedback ontvangen tijdens de voorgaande sprints. Tijdens deze sprint kan ik dit wel aantonen door te laten zien dat ik gebruik maak van principes en conventies, zoals ui events, progressive disclosure, basisprincipes JS etc.. **LAAT DIT CHECKPOINTEN!!!!**
+
+* `1.2.2 Feedback verwerken`
+Na de feedback over de code design revieuw in sprint 4, moet ik er nu voor zorgen dat ik ontvangen feedback goed verwerk en duidelijker documenteer om dit aan te tonen.**LAAT DIT CHECKPOINTEN!!!!**
+
+* `1.3.1 Luisteren`
+In de voorgaande sprints heb ik dit niet kunnen laten zien. In deze sprint kan ik dit bijvoorbeeld aantonen door de resultaten die voortgekomen zijn van de analyse voor de briefing te laten zien. Of usertests te documenteren en gegeven feedback te verwerken.**LAAT DIT CHECKPOINTEN!!!!**
+
+* `1.3.3 Documentatie voortgang`
+Deze is niet heel duidelijk. Ik denk dat ik hier mijn voortgang tijdens het projectproces in mijn wiki zal helpen bij het aantonen van mijn documentatievaardigheden.**LAAT DIT CHECKPOINTEN!!!!**
+
+* `1.5.1 Internationale ontwikkelingen`
+Mijn ge-update versie mijn we love web notes zouden als goede bewijslast dienen voor mijn kennis van internationale ontwikkelingen in het vakgebied. 
+
+* `1.5.3 Zelfreflectie`
+Dit heb ik wel aangetoond in sprint 4, alhoewel ik dit weer moet aantonen voor deze sprint als voorbereiding op het end term assesment. Hiervoor dient deze wiki als goede bewijslast om inzicht te tonen in eigen capaciteiten en beperkingen en kan deze benoemen. Daar ben ik nu mee bezig ;).
+
+***
+### Verbeterpunten bewijslast, CHECKPOINT INDIEN TIJD OVER
+
+`1.1.3 Resultaten Tonen`
+
+_Verbetering:_ In sprint 4 en 5 toonde ik niet goed wat ik individueel had opgeleverd. In sprint 6 streef ik ernaar mijn algehele progressie en eindresultaat duidelijker te presenteren.
+
+`1.2.1 Concrete Issues Beschrijven`
+
+_Verbetering: _ Hoewel ik issues heb gegeven aan teamgenoten, kan ik dit verbeteren door ze concreter te beschrijven en me op specifieke aspecten te richten.
+
+`1.4.2 Verbeterde Wireflow en Interactie`
+
+_Verbetering: _Mijn wireflow was goed, maar ik kan de interactie verbeteren door nieuwe interacties te bedenken en de breakdown specifieker te noteren.
+
+
+
+
