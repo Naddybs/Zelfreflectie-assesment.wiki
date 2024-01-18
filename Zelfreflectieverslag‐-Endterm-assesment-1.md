@@ -98,11 +98,11 @@ _Verbetering:_ In sprint 4 en 5 toonde ik niet goed wat ik individueel had opgel
 
 `1.2.1 Concrete Issues Beschrijven`
 
-_Verbetering: _ Hoewel ik issues heb gegeven aan teamgenoten, kan ik dit verbeteren door ze concreter te beschrijven en me op specifieke aspecten te richten.
+_Verbetering:_ Hoewel ik issues heb gegeven aan teamgenoten, kan ik dit verbeteren door ze concreter te beschrijven en me op specifieke aspecten te richten.
 
 `1.4.2 Verbeterde Wireflow en Interactie`
 
-_Verbetering: _Mijn wireflow was goed, maar ik kan de interactie verbeteren door nieuwe interacties te bedenken en de breakdown specifieker te noteren.
+_Verbetering:_ Mijn wireflow was goed, maar ik kan de interactie verbeteren door nieuwe interacties te bedenken en de breakdown specifieker te noteren.
 
 
 
