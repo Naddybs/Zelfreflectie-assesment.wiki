@@ -4,9 +4,14 @@ _Deze wiki bevat ee gedetaileerde blik op mijn progressie en leerproces op deze 
 ***
 
 
-## Post its met methoden en technieken die ik heb toegepast op basis van de verschillende fases van de dev-life cycle
+## Post its met methoden en technieken die we hebben toegepast op basis van de verschillende fases van de dev-life cycle
+
+<img width="587" alt="Schermafbeelding 2024-01-18 om 01 14 32" src="https://github.com/Naddybs/Zelfreflectie-assesment/assets/144009698/88702f43-89e3-45d3-b51f-f36dacfef581">
+
+> Uitgebreide analyse
 
 ### Analysefase
+
 **Briefing/Debriefing**
 * `Gedragsindicatoren:` 
 - 1.4.1, 1.3.1: Een gestructureerde start en afronding van projecten om duidelijke doelen te stellen en ervoor te zorgen dat iedereen op 1 lijn zit.
@@ -22,6 +27,9 @@ _Deze wiki bevat ee gedetaileerde blik op mijn progressie en leerproces op deze 
 **Interface inventory, code comventies**
 * `Gedragsindicatoren:`
 - 1.4.1, 1.2.2: structureren en analyseren voor een goede opzet voor je begint met een project.
+
+***
+
 
 ### Ontwerpfase
 **Wireflows**
@@ -39,6 +47,8 @@ _Deze wiki bevat ee gedetaileerde blik op mijn progressie en leerproces op deze 
 **Figma, Lofi, Hifi- en breakdownschetsen**
 * `Gedragsindicatoren:`
 - 1.4.2: tools voor het visualiseren van ontwerpideeën 
+
+***
 
 
 ### Bouwfase:
@@ -65,6 +75,8 @@ _Deze wiki bevat ee gedetaileerde blik op mijn progressie en leerproces op deze 
 
 ## Vergelijking methode en technieken met mijn portflow
 In dit kopje vergelijk ik de toegepaste methoden en technieken met mijn persoonlijke workflow, waarbij ik me richt op de noodzakelijke bewijslast voor specifieke gedragsindicatoren. Dit geeft me inzicht in mijn ontwikkeling en toont gebieden waar verbetering voor mogelijk is.
+
+***
 
 ###  Noodzakelijk, MOET NOG CHECKPOINTEN VOOR ENDTERM!!!!
 
