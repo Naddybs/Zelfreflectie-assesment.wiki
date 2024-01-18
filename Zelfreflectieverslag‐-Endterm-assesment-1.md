@@ -1,12 +1,11 @@
 # In kaart brengen van mijn ontwikkeling
 _Deze wiki bevat ee gedetaileerde blik op mijn progressie en leerproces op deze studie. Dit omvat verschillende methoden, technieken en gedragsindicatoren die ik heb toegepast tijdens mijn ontwikkelingsproces._
 
-***
-
-
 ## Post its met methoden en technieken die we hebben toegepast op basis van de verschillende fases van de dev-life cycle
 
 <img width="587" alt="Schermafbeelding 2024-01-18 om 01 14 32" src="https://github.com/Naddybs/Zelfreflectie-assesment/assets/144009698/88702f43-89e3-45d3-b51f-f36dacfef581">
+
+***
 
 > Uitgebreide analyse
 
