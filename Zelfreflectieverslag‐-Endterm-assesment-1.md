@@ -130,3 +130,5 @@ Een groot valkuil voor mij was het vragen om hulp. Dit is iets wat ik heel moeil
 Ik heb geleerd wat zelfstandiger te worden door bepaalde dingen gelijk proberen aan te pakken en de nodige vragen te stellen zodat ik niet vastloop. Ik vind het fijn dat we deze sprint alleen werken. Nu heb ik beter overzicht over wat mijn eigen capaciteiten zijn en kan ik meer verantwoordelijkheid nemen voor mijn eigen werk en resultaten.
 
 
+# Feedback endterm assesment s1
+
