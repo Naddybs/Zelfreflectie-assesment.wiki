@@ -132,3 +132,7 @@ Ik heb geleerd wat zelfstandiger te worden door bepaalde dingen gelijk proberen 
 
 # Feedback endterm assesment s1
 
+### Advies docenten
+Je hebt je bewijslast voor semester 1 aangevuld. Het is wel jammer dat je een beetje achter de feiten aan blijft lopen. Dat komt o.a. door familieomstandigheden, maar ook door je houding. Een HBO studie zoals deze vraagt om eigen regie en iets willen leren, niet omdat een leraar het zegt. Als je doorgaat met een schoolse houding, wordt semester 2 heel moeilijk om te halen. Vraag om hulp en feedback om zélf verder te komen.
+
+
