@@ -135,4 +135,16 @@ Ik heb geleerd wat zelfstandiger te worden door bepaalde dingen gelijk proberen 
 ### Advies docenten
 Je hebt je bewijslast voor semester 1 aangevuld. Het is wel jammer dat je een beetje achter de feiten aan blijft lopen. Dat komt o.a. door familieomstandigheden, maar ook door je houding. Een HBO studie zoals deze vraagt om eigen regie en iets willen leren, niet omdat een leraar het zegt. Als je doorgaat met een schoolse houding, wordt semester 2 heel moeilijk om te halen. Vraag om hulp en feedback om zélf verder te komen.
 
+**Zelfreflectie**
+
+Na het ontvangen van feedback ben ik ben me bewust geworden van mijn achterstand en de mogelijke oorzaken daarvan, zoals familieomstandigheden en mijn eigen houding ten opzichte van mijn studie. De ontvangen feedback benadrukte dat ik achter de feiten aan blijf lopen, deels door externe omstandigheden, maar ook door mijn eigen houding.
+
+Na mijn endterm geef ik toe dat ik niet genoeg heb gedaan om mijn prestaties te verbeteren. Ik was vaak afwezig en liep achter met de stof. Dit besef heeft me aangespoord om een afspraak te maken bij de studentendecaan. Ik heb contact opgenomen met de studentendecaan en ik heb met haar besproken om hulp te krijgen van de studentenpsycholoog. Samen hebben we gekeken naar technieken om mijn werk beter te structureren en te plannen. Dit omvatte het identificeren van patronen in mijn werkgedrag, zoals periodes van productiviteit gevolgd door motivatie verlies en achterstand.
+
+Door deze zelfreflectie wil ik mijn best doen om mijn aanpak te veranderen en meer verantwoordelijkheid te nemen voor mijn eigen leerproces. Ik begrijp dat een HBO studie eigen regie vereist.
+
+
+
+
+
 
