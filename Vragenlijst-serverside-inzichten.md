@@ -1,6 +1,6 @@
 ## Resultaten na sprint 9
 
- 1. Ik kan uitleggen wat Node.js is en waarvoor het gebruikt wordt
+ 1. Ik kan uitleggen wat Node.js is en waarvoor het gebruikt wordt 
 
 2. Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt
 
@@ -35,11 +35,17 @@
 17. Ik heb een strategie voor debuggen in EJS
  
 18. Ik kan data fetchen uit een REST API
- Ik snap het verschil tussen HTTP_REQUESTS van het type GET, POST en PATCH
- Ik kan data uit een REST API filteren of sorteren
- Ik weet wat .then doet in de functie voor het laden van data
- Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON
+
+19. Ik snap het verschil tussen HTTP_REQUESTS van het type GET, POST en PATCH
+
+20. Ik kan data uit een REST API filteren of sorteren
+
+21. Ik weet wat .then doet in de functie voor het laden van data
+
+22. Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON
  
- Ik kan met een formulier data naar de server POST-en en gebruiken bij het renderen van een pagina
- Ik kan formulier data die is ge-POST opslaan in een array op de server en gebruiken bij het renderen van een pagina
- Ik kan formulier data die is ge-POST door middle van een PATCH HTTP_REQUEST opslaan in de REST API
+23. Ik kan met een formulier data naar de server POST-en en gebruiken bij het renderen van een pagina
+
+24. Ik kan formulier data die is ge-POST opslaan in een array op de server en gebruiken bij het renderen van een pagina
+
+25. Ik kan formulier data die is ge-POST door middle van een PATCH HTTP_REQUEST opslaan in de REST API
