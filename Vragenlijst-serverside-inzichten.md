@@ -49,3 +49,9 @@
 **24. Ik kan formulier data die is ge-POST opslaan in een array op de server en gebruiken bij het renderen van een pagina** `1pt`
 
 **25. Ik kan formulier data die is ge-POST door middle van een PATCH HTTP_REQUEST opslaan in de REST API** `0pt`
+
+### `Reflectie`
+
+Het invullen van een vragenlijst over serverside technologieën zoals data node, express, en ejs heeft mij inzicht gegeven over mijn progressie op dit gebied. Ik heb mezelf in totaal 19 punten gegeven, wat me een idee gaf van mijn huidige capaciteiten en waar ik kan verbeteren. Deze laatste drie sprints waren vooral moeilijk voor me, omdat ik veel moeite had om de stof onder de knie te krijgen. Maar naarmate ik meer oefende en gewoon deed, begon ik langzaam maar zeker te begrijpen wat ik aan het doen was.
+
+Hoewel ik nog niet helemaal tevreden ben met mijn niveau, merk ik wel kleine stapjes vooruitgang. Een belangrijke les die ik heb geleerd, is dat het helpt om de regels code stap voor stap uit te schrijven en te documenteren wat ze doen, door middel van commentaar in mijn code. Op die manier kan ik later, wanneer ik aan een nieuw project begin, terugkijken en begrijpen wat ik aan het doen ben.
