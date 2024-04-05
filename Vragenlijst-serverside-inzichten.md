@@ -10,7 +10,7 @@
 
 **5. Ik weet waarom ik mijn Node.js project regelmatig moet herstarten en kan dit uitleggen**  1pt
 
-**6. Ik heb een strategie voor debuggen inNode.js** 2pt
+**6. Ik heb een strategie voor debuggen inNode.js** 1pt
  
 **7. Ik kan uitleggen wat Express.js doet en waarom het nodig is om met Node.js een website te bouwen** 1pt
 
