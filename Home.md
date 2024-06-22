@@ -2,6 +2,8 @@
 
 ***
 
+### Post its met methoden en technieken die we hebben toegepast op basis van de verschillende fases van de dev-life cycle
+
 <img width="600" alt="Schermafbeelding 2024-06-22 om 07 52 48" src="https://github.com/Naddybs/Zelfreflectie-assesment/assets/144009698/6f24f204-2309-4bf2-9ca5-0af60aa34e44">
 
 <img width="626" alt="Schermafbeelding 2024-06-22 om 07 53 09" src="https://github.com/Naddybs/Zelfreflectie-assesment/assets/144009698/4b00f846-386d-4a95-8901-b99edeac44eb">
