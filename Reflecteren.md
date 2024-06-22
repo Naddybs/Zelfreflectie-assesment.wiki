@@ -30,6 +30,12 @@ Een belangrijk inzicht dat ik tijdens deze reflectie kreeg, was dat ik nog veel 
 
 ***
 
-
-
 ### Reflecteren op het jaar
+
+Het afgelopen schooljaar is voor mij een leerzame en uitdagende periode geweest waarin ik veel over mezelf en mijn interesses heb ontdekt. Hieronder reflecteer ik op mijn ervaringen, mijn groei als student en mijn toekomstplannen binnen dit vakgebied.
+
+De start van dit schooljaar was voor mij een uitdaging. Ik had mezelf hoge verwachtingen gesteld en voelde daardoor veel druk om te presteren. Hierdoor viel ik gedurende het jaar soms terug in stressvol gedrag en uitstelgedrag. Het was moeilijk om mijn weg te vinden in de studie en ik worstelde met het begrijpen van de complexe concepten en code. Dit leidde tot frustratie en onzekerheid over mijn vaardigheden. Ik ben actief opzoek gegaan naar ondersteuning en advies, dit heeft mij geholpen om langzaam maar zeker structuur te vinden. Dit proces heeft me geholpen om inzicht te krijgen over dingen waarin ik wil verbeteren om te groeien.
+
+Gedurende het jaar heb ik gemerkt dat ik me wil verbeteren in het gestructureerd werken en beter plannen van mijn taken. Dit zal me helpen om efficiënter te zijn en meer diepgaand te kunnen leren over code en technieken. Mijn focus ligt op het versterken van mijn programmeer vaardigheden en het verkennen van UX design. Hoewel ik nog niet zeker weet of ik me wil richten op IT of juist meer op UX design, heb ik ontdekt dat beide gebieden me aanspreken en dat mijn interesse vooral ligt in het toegankelijk maken van het web.
+
+Aan het begin van het jaar twijfelde ik of deze studie echt iets voor mij was, maar gedurende het jaar ben ik gegroeid in mijn interesse. Ik vind het oprecht leuk om te experimenteren met design en om na te denken over hoe gebruikers interactie hebben met digitale producten. Ik geloof dat ik door kleine stappen te zetten mijn kennis en vaardigheden kan blijven verbeteren en mijn doelen kan bereiken binnen dit vakgebied.
