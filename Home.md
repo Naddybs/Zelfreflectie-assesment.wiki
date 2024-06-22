@@ -1,3 +1,6 @@
+# In kaart brengen van mijn ontwikkeling
+
+***
 
 <img width="600" alt="Schermafbeelding 2024-06-22 om 07 52 48" src="https://github.com/Naddybs/Zelfreflectie-assesment/assets/144009698/6f24f204-2309-4bf2-9ca5-0af60aa34e44">
 
