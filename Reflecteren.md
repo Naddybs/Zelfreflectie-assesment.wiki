@@ -1,4 +1,6 @@
-.
+# Methoden en technieken semester 2
+
+
 
 
 
